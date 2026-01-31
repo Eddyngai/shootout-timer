@@ -1,0 +1,105 @@
+body {
+  font-family: 'Roboto', sans-serif;
+  text-align: center;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  margin-top: 20px;
+  font-size: 56px;
+  color: #ff9800;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.5);
+}
+
+#totalTime {
+  font-size: 48px;
+  font-weight: bold;
+  margin: 20px;
+  color: #fff;
+  transition: color 0.3s ease;
+}
+
+#totalTime.red {
+  color: #ff4d4d;
+}
+
+#player {
+  font-size: 28px;
+  margin: 10px;
+}
+
+#timer {
+  font-size: 80px;
+  margin: 20px auto;
+  font-weight: bold;
+  color: #fff;
+  width: 200px;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease;
+}
+
+#timer.red {
+  color: #ff4d4d;
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+#status {
+  font-size: 28px;
+  margin-top: 15px;
+  font-weight: bold;
+  min-height: 1.4em;
+}
+
+.buttons {
+  margin-top: 20px;
+}
+
+button {
+  font-size: 20px;
+  padding: 12px 24px;
+  margin: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #ff9800;
+  color: #fff;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background: #e68900;
+  transform: translateY(-2px);
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* Mobile responsive */
+@media (max-width: 480px) {
+  h1 { font-size: 40px; }
+  #totalTime { font-size: 32px; }
+  #player { font-size: 22px; }
+  #timer { width: 160px; height: 160px; font-size: 64px; }
+  button { font-size: 18px; padding: 10px 18px; }
+}

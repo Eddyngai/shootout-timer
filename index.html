@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>SHOOTOUT 計時器</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@700&display=swap" rel="stylesheet"> 
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>SHOOTOUT</h1>
+
+  <div id="totalTime">剩餘總時間: 10:00</div>
+  <div id="player">當前玩家: A</div>
+  <div id="timer">15</div>
+  <div id="status"></div>
+
+  <div class="buttons">
+    <button id="startPauseBtn">開始</button>
+    <button id="nextBtn">完成，換人</button>
+    <button id="resetBtn">重置</button>
+  </div>
+
+  <!-- Optional: put beep.mp3 in the same folder. JS has a WebAudio fallback if audio can't play. -->
+  <audio id="beep" src="beep.mp3" preload="auto"></audio>
+
+  <script src="app.js"></script>
+</body>
+</html>
